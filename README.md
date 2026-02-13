@@ -113,6 +113,4 @@
   
   ### ✨ Let's build something amazing together! ✨
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=wonderswon6-lgtm&color=blueviolet&style=for-the-badge)
-  
 </div>
